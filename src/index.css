@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-blue: #25B5C3;
+  --color-tahiti: #3ab7bf;
+  --color-bermuda: #78dcca;
+    --radius-5xl: 5rem; 
+}
+
+.scrollbar-none {
+  scrollbar-width: none; 
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
